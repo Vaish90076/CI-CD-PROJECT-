@@ -1,0 +1,21 @@
+{
+  "name": "hello-secure-cicd",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start:pm2": "pm2 start ecosystem.config.js --env production",
+    "test": "jest --runInBand",
+    "lint": "eslint . || true",
+    "audit": "npm audit --audit-level=moderate || true"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.0.0",
+    "eslint": "^8.0.0",
+    "pm2": "^5.2.0"
+  }
+}
